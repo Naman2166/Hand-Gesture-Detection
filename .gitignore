@@ -1,0 +1,12 @@
+# Ignore all image files in dataset folder and any of its subfolders
+dataset/**/*.jpg              
+dataset/**/*.jpeg
+dataset/**/*.png
+
+# Keep the folder structure by keeping .gitkeep files
+!dataset/**/.gitkeep
+
+
+# dataset/**/*.jpg => Ignore .jpg images in any subfolder under dataset/
+# !dataset/**/.gitkeep => Do NOT ignore any .gitkeep files (so Git keeps empty folders)
+
